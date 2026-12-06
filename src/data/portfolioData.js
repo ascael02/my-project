@@ -1,11 +1,7 @@
-/**
- * Portfolio Content Configuration
- * ---------------------------------------------------------------------------
- * Edit the values below to personalize your portfolio. No build step needed.
- */
-window.PORTFOLIO_DATA = {
+export const PORTFOLIO_DATA = {
   profile: {
     handle: 'ascael02',
+    name: 'Ascael',
     availability: 'Available for select projects & full-time roles',
     bio: 'I’m Ascael, a software engineer focused on fast interfaces, resilient backend architecture, and developer tools that feel effortless to use.',
     location: 'Remote / UTC-5',
@@ -14,7 +10,32 @@ window.PORTFOLIO_DATA = {
     stack: 'TypeScript, React, Node.js, Go',
     githubUrl: 'https://github.com/ascael02',
     email: 'hello@ascael.dev',
+    socials: [
+      { label: 'GitHub', url: 'https://github.com/ascael02' },
+      { label: 'LinkedIn', url: 'https://linkedin.com' },
+      { label: 'X / Twitter', url: 'https://x.com' },
+    ],
+    metrics: [
+      { value: '5+', label: 'Years building' },
+      { value: '20+', label: 'Shipped products' },
+      { value: '99.9%', label: 'Craft mindset' },
+    ],
   },
+
+  navLinks: [
+    { id: 'work', label: 'Work' },
+    { id: 'capabilities', label: 'Capabilities' },
+    { id: 'experience', label: 'Experience' },
+    { id: 'about', label: 'About' },
+    { id: 'contact', label: 'Contact' },
+  ],
+
+  projectFilters: [
+    { id: 'all', label: 'All' },
+    { id: 'web', label: 'Web Apps' },
+    { id: 'systems', label: 'Systems' },
+    { id: 'design', label: 'Design' },
+  ],
 
   projects: [
     {
@@ -153,6 +174,27 @@ window.PORTFOLIO_DATA = {
         'Shipped 10+ production web launches with emphasis on Core Web Vitals and SEO.',
         'Maintained open-source utilities for static site optimization and accessibility linting.',
       ],
+    },
+  ],
+
+  principles: [
+    {
+      num: '01',
+      title: 'Performance as a feature',
+      description:
+        'Fast load times and snappy interactions shape trust long before a user reads a line of copy.',
+    },
+    {
+      num: '02',
+      title: 'Accessible by default',
+      description:
+        'Semantic markup, keyboard navigation, and legible contrast belong in the foundation, not an audit checklist.',
+    },
+    {
+      num: '03',
+      title: 'Boring, reliable foundations',
+      description:
+        'Simple abstractions and strong tests let teams iterate quickly without accumulating brittle complexity.',
     },
   ],
 };
