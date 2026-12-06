@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Ascael (@ascael02) — Software Engineer & Product Builder crafting fast, accessible web applications and developer tools." />
+  <meta name="theme-color" content="#f7f6f2" />
+  <title>Ascael — Software Engineer &amp; Product Builder</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171717'/%3E%3Cpath d='M9 22L16 8l7 14h-3.2l-1.5-3.2h-4.6L12.2 22H9zm5.8-6h2.4L16 13.3 14.8 16z' fill='%23f7f6f2'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved or system theme before first paint to prevent flash
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Ascael home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text" id="brand-handle">ascael02</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#capabilities" class="nav-link">Capabilities</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#work" class="mobile-nav-link">Work</a>
+      <a href="#capabilities" class="mobile-nav-link">Capabilities</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-availability">Available for select projects &amp; full-time roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Designing &amp; engineering
+            <span class="serif-accent">thoughtful software</span>
+            for the modern web.
+          </h1>
+
+          <p class="hero-subtitle" id="hero-bio">
+            I’m Ascael, a software engineer focused on fast interfaces, resilient backend architecture, and developer tools that feel effortless to use.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">
+              View Selected Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Quick profile summary">
+          <div class="hero-card-header">
+            <span class="mono-label">Profile.json</span>
+            <span class="badge-subtle" id="profile-location">Remote / UTC-5</span>
+          </div>
+
+          <dl class="profile-facts">
+            <div class="fact-row">
+              <dt>Role</dt>
+              <dd id="fact-role">Full-Stack Engineer</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Focus</dt>
+              <dd id="fact-focus">Web Apps, Systems &amp; DX</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Core Stack</dt>
+              <dd id="fact-stack">TypeScript, React, Node.js, Go</dd>
+            </div>
+            <div class="fact-row">
+              <dt>GitHub</dt>
+              <dd>
+                <a href="https://github.com/ascael02" target="_blank" rel="noopener noreferrer" class="inline-link" id="fact-github">
+                  github.com/ascael02 ↗
+                </a>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">5+</span>
+              <span class="metric-label">Years building</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">20+</span>
+              <span class="metric-label">Shipped products</span>
+            </div>
+            <div class="metric">
+              <span class="metric-value">99.9%</span>
+              <span class="metric-label">Craft mindset</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="mono-label">01 / Selected Work</p>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category" id="project-filters">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="web">Web Apps</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="systems">Systems</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="design">Design</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <!-- Populated cleanly from data.js -->
+        </div>
+
+        <noscript>
+          <p class="noscript-note">Enable JavaScript to browse interactive project filters and case studies, or visit <a href="https://github.com/ascael02">github.com/ascael02</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- Capabilities -->
+    <section class="section section-alt" id="capabilities">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="mono-label">02 / Capabilities</p>
+            <h2 class="section-title">What I Build With</h2>
+          </div>
+          <p class="section-lead">
+            A pragmatic toolkit focused on maintainability, performance, and clear user experience.
+          </p>
+        </div>
+
+        <div class="capabilities-grid" id="capabilities-grid">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="mono-label">03 / Experience</p>
+            <h2 class="section-title">Career &amp; Milestones</h2>
+          </div>
+          <p class="section-lead">
+            Shipping software across product teams, developer tooling, and independent builds.
+          </p>
+        </div>
+
+        <div class="timeline" id="experience-timeline">
+          <!-- Populated from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-narrative reveal">
+          <p class="mono-label">04 / About</p>
+          <h2 class="section-title">Simplicity is earned through clarity.</h2>
+          <p>
+            I believe great software respects the user’s time. Whether architecting a distributed API or refining a micro-interaction, I care deeply about eliminating friction, writing clear code, and leaving systems easier to understand than I found them.
+          </p>
+          <p>
+            Outside of day-to-day engineering, I explore design systems, command-line ergonomics, and open-source tooling.
+          </p>
+        </div>
+
+        <div class="principles-list reveal">
+          <article class="principle-item">
+            <span class="principle-num">01</span>
+            <div>
+              <h3>Performance as a feature</h3>
+              <p>Fast load times and snappy interactions shape trust long before a user reads a line of copy.</p>
+            </div>
+          </article>
+          <article class="principle-item">
+            <span class="principle-num">02</span>
+            <div>
+              <h3>Accessible by default</h3>
+              <p>Semantic markup, keyboard navigation, and legible contrast belong in the foundation, not an audit checklist.</p>
+            </div>
+          </article>
+          <article class="principle-item">
+            <span class="principle-num">03</span>
+            <div>
+              <h3>Boring, reliable foundations</h3>
+              <p>Simple abstractions and strong tests let teams iterate quickly without accumulating brittle complexity.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="mono-label">05 / Contact</p>
+          <h2 class="section-title">Let’s build something meaningful.</h2>
+          <p class="contact-copy">
+            Have a product idea, engineering challenge, or role in mind? Reach out directly or send a quick note using the form.
+          </p>
+
+          <div class="email-box">
+            <div>
+              <span class="email-label">Direct Email</span>
+              <code class="email-address" id="contact-email">hello@ascael.dev</code>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">
+              Copy Email
+            </button>
+          </div>
+
+          <div class="social-links" aria-label="Social links">
+            <a href="https://github.com/ascael02" target="_blank" rel="noopener noreferrer" class="social-chip">
+              GitHub ↗
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-chip">
+              LinkedIn ↗
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-chip">
+              X / Twitter ↗
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="sender-name">Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="Ada Lovelace" required autocomplete="name" />
+          </div>
+
+          <div class="form-field">
+            <label for="sender-email">Email</label>
+            <input type="email" id="sender-email" name="email" placeholder="ada@example.com" required autocomplete="email" />
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Tell me a bit about your project or timeline..." required></textarea>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Ascael (<a href="https://github.com/ascael02" target="_blank" rel="noopener noreferrer">@ascael02</a>). Built with semantic HTML, CSS &amp; vanilla JS.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modal-category">Category</span>
+          <h3 class="modal-title" id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-preview" id="modal-preview" aria-hidden="true"></div>
+        <p class="modal-summary" id="modal-summary"></p>
+
+        <div class="modal-meta-grid">
+          <div>
+            <span class="mono-label">Role</span>
+            <p id="modal-role"></p>
+          </div>
+          <div>
+            <span class="mono-label">Year</span>
+            <p id="modal-year"></p>
+          </div>
+        </div>
+
+        <div class="modal-highlights-wrap">
+          <span class="mono-label">Key Highlights</span>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+        </div>
+
+        <div class="tag-list" id="modal-tags"></div>
+      </div>
+
+      <div class="modal-footer" id="modal-links"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

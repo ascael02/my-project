@@ -3,6 +3,19 @@
   "name": "Make a personal portfolio site",
   "createdAt": "2026-12-06T03:58:19.029Z",
   "filename": "941394e6-1c14-43ca-b5a5-28b5111ebeed.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "801220a3-fa2f-41a7-bfec-adc3df0ba383",
+      "role": "user",
+      "content": "Make a personal portfolio site",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T03:58:21.048Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
